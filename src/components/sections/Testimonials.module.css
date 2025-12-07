@@ -1,0 +1,70 @@
+.section {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--surface);
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+.title {
+    font-size: 2.5rem;
+    color: var(--secondary);
+    margin-bottom: var(--spacing-lg);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.card {
+    background: var(--background);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    position: relative;
+}
+
+.quote {
+    font-size: 1.125rem;
+    color: var(--foreground);
+    font-style: italic;
+    margin-bottom: var(--spacing-md);
+    line-height: 1.6;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--border);
+    background-size: cover;
+    background-position: center;
+}
+
+.info {
+    text-align: left;
+}
+
+.name {
+    font-weight: 600;
+    color: var(--secondary);
+    display: block;
+}
+
+.role {
+    font-size: 0.875rem;
+    color: var(--muted);
+}
